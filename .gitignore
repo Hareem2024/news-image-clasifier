@@ -1,0 +1,5 @@
+# Model files (too large)
+data/models/*.h5
+data/models/*.keras
+
+.gitconfig-local
